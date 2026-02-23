@@ -1,0 +1,45 @@
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.deps.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\bin\Debug\net6.0\SingleRepositoryArch.Data.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\bin\Debug\net6.0\SingleRepositoryArch.Data.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.AssemblyReference.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.AssemblyInfoInputs.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.AssemblyInfo.cs
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.CoreCompileInputs.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.CopyComplete
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\refint\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.Application.Core\obj\Debug\net6.0\ref\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.deps.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Data.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Data.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.AssemblyReference.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.AssemblyInfoInputs.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.AssemblyInfo.cs
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.CoreCompileInputs.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.CopyComplete
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\refint\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\ref\SingleRepositoryArch.Core.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.deps.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Data.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\bin\Debug\net6.0\SingleRepositoryArch.Data.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.AssemblyReference.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.AssemblyInfoInputs.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.AssemblyInfo.cs
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.CoreCompileInputs.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.csproj.CopyComplete
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\refint\SingleRepositoryArch.Core.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.Core\obj\Debug\net6.0\ref\SingleRepositoryArch.Core.dll

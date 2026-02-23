@@ -1,0 +1,177 @@
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\appsettings.Development.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\appsettings.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.exe
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.deps.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.runtimeconfig.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Humanizer.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.Drawing.Common.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.Runtime.Caching.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.Security.Permissions.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\System.Windows.Extensions.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.Data.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\bin\Debug\net6.0\SingleRepositoryArch.Data.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.AssemblyReference.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.GeneratedMSBuildEditorConfig.editorconfig
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.AssemblyInfoInputs.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.AssemblyInfo.cs
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.CoreCompileInputs.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.MvcApplicationPartsAssemblyInfo.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\staticwebassets.build.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\staticwebassets.development.json
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\scopedcss\bundle\SingleRepositoryArch.UI.styles.css
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.CopyComplete
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\refint\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.pdb
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.genruntimeconfig.cache
+F:\Companies\For-Github\Single-Repository\SingleRepository.UI\obj\Debug\net6.0\ref\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\appsettings.Development.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\appsettings.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.exe
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.deps.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.runtimeconfig.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Humanizer.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Drawing.Common.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Runtime.Caching.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Security.Permissions.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Windows.Extensions.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Data.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Data.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.AssemblyReference.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.GeneratedMSBuildEditorConfig.editorconfig
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.AssemblyInfoInputs.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.AssemblyInfo.cs
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.CoreCompileInputs.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.MvcApplicationPartsAssemblyInfo.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\staticwebassets.build.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\staticwebassets.development.json
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\scopedcss\bundle\SingleRepositoryArch.UI.styles.css
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.CopyComplete
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\refint\SingleRepositoryArch.UI.dll
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.pdb
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.genruntimeconfig.cache
+F:\Companies\For-Github\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\ref\SingleRepositoryArch.UI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\appsettings.Development.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\appsettings.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.exe
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.deps.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.runtimeconfig.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.UI.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Humanizer.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Drawing.Common.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Runtime.Caching.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Security.Permissions.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\System.Windows.Extensions.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Core.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Data.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Core.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\bin\Debug\net6.0\SingleRepositoryArch.Data.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.AssemblyReference.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.GeneratedMSBuildEditorConfig.editorconfig
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.AssemblyInfoInputs.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.AssemblyInfo.cs
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.CoreCompileInputs.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.MvcApplicationPartsAssemblyInfo.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\staticwebassets.build.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\staticwebassets.development.json
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\scopedcss\bundle\SingleRepositoryArch.UI.styles.css
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.csproj.CopyComplete
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\refint\SingleRepositoryArch.UI.dll
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.pdb
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\SingleRepositoryArch.UI.genruntimeconfig.cache
+F:\Companies\Github Project\SingleRepositoryArch\SingleRepositoryArch.UI\obj\Debug\net6.0\ref\SingleRepositoryArch.UI.dll
